@@ -1,0 +1,23 @@
+{
+  "name": "api-autenticacion",
+  "version": "1.0.0",
+  "description": "API REST para registro e inicio de sesion",
+  "main": "app.js",
+"scripts": {
+  "start": "node app.js",
+  "dev": "nodemon app.js"
+},
+  "keywords": [],
+  "author": "Johnatan Sierra",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.9.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
